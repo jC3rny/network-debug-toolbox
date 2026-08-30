@@ -6,7 +6,7 @@
 # Base pinned by multi-arch index digest (amd64 + arm64 — keeps native local builds
 # and amd64 publish working). Refresh with:
 #   docker buildx imagetools inspect --format '{{.Manifest.Digest}}' cgr.dev/chainguard/wolfi-base:latest
-FROM cgr.dev/chainguard/wolfi-base:latest@sha256:34977aa13765da89f60fee8fe5230e2bb1c55192df08e383c58221ee0d1277fb
+FROM cgr.dev/chainguard/wolfi-base:latest@sha256:03c6561658909fc4eadd0b2dc717375df40a22cc05455b8f82f1f1974e7e4427
 
 LABEL org.opencontainers.image.title="network-debug-toolbox" \
       org.opencontainers.image.description="Hardened, non-root network debugging toolbox for Kubernetes (Wolfi base)" \
