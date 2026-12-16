@@ -4,8 +4,8 @@ description: >-
   Hardened, non-root network debugging toolbox deployed as a per-node DaemonSet
   you exec into.
 type: application
-version: 0.1.1
-appVersion: 0.1.1
+version: 0.1.2
+appVersion: 0.1.2
 keywords:
   - networking
   - debugging
